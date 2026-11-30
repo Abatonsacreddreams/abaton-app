@@ -77,6 +77,9 @@
   </div>
   <p class="scroll-hint" id="scrollHint">↓</p>
 
+  <div class="msg ok" id="donePanel"><span id="doneText"></span><br>
+    <button type="button" id="again" style="margin-top:12px;background:none;border:1px solid var(--salvia);border-radius:999px;padding:8px 16px;font:500 14px Montserrat,sans-serif;color:#3c4e33;cursor:pointer"></button></div>
+
   <form id="form" novalidate>
     <h2 id="tDati"></h2>
     <div class="grid">
@@ -142,6 +145,18 @@ function pickLang(){
   return DOC[n] ? n : "it";
 }
 
+const KEY = "abatonPrivacy";
+function leggiFatto(){ try { const v = JSON.parse(localStorage.getItem(KEY) || "null"); return v && v.versione === VERSIONE ? v : null; } catch(e){ return null; } }
+function salvaFatto(){ try { localStorage.setItem(KEY, JSON.stringify({versione: VERSIONE, data: new Date().toLocaleDateString("it-IT")})); } catch(e){} }
+let mostraForm = false;
+function aggiornaFatto(){
+  const f = leggiFatto(), u = UI[lang];
+  const nascondi = f && !mostraForm;
+  $("donePanel").style.display = nascondi ? "block" : "none";
+  $("form").style.display = nascondi ? "none" : "block";
+  if (f){ $("doneText").textContent = u.done.replace("{data}", f.data); $("again").textContent = u.again; }
+}
+
 function render(l){
   lang = l;
   const d = DOC[l], u = UI[l];
@@ -164,7 +179,15 @@ function render(l){
   document.querySelectorAll("#langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === l));
   ["errInfo","err7","err8"].forEach(id => $(id).style.display = "none");
   $("msg").style.display = "none";
+  aggiornaFatto();
 }
+
+$("again").onclick = () => {
+  mostraForm = true;
+  const f = $("form"); f.reset();
+  f.querySelectorAll("input,button").forEach(e => e.disabled = false);
+  $("msg").style.display = "none"; aggiornaFatto();
+};
 
 LANGS.forEach(([code,name]) => {
   const b = document.createElement("button");
@@ -201,9 +224,17 @@ $("form").addEventListener("submit", async ev => {
       })
     });
     const out = await res.json();
-    if (!out.ok) throw new Error(out.error || "errore");
-    $("form").querySelectorAll("input,button").forEach(e => e.disabled = true);
-    msg.className = "msg ok"; msg.textContent = u.ok;
+    if (out.dup){
+      $("form").querySelectorAll("input,button").forEach(e => e.disabled = true);
+      msg.className = "msg ok";
+      msg.textContent = u.dup.replace("{nome}", nome + " " + cognome).replace("{data}", out.data || "");
+      salvaFatto();
+    } else {
+      if (!out.ok) throw new Error(out.error || "errore");
+      $("form").querySelectorAll("input,button").forEach(e => e.disabled = true);
+      msg.className = "msg ok"; msg.textContent = u.ok;
+      salvaFatto();
+    }
   }catch(e){
     btn.disabled = false;
     msg.className = "msg ko"; msg.textContent = u.ko;

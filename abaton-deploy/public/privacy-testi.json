@@ -14,7 +14,10 @@
    "ko": "Invio non riuscito. Controlla la connessione e riprova.",
    "choose": "Seleziona una delle due opzioni.",
    "must": "Questa casella è obbligatoria.",
-   "fill": "Compila nome, cognome ed e-mail."
+   "fill": "Compila nome, cognome ed e-mail.",
+   "done": "Hai già compilato questo modulo il {data}. Grazie!",
+   "again": "Compila per un'altra persona",
+   "dup": "Risulta già un modulo compilato a nome di {nome} con questa e-mail il {data}: non serve compilarlo di nuovo. Per modificare le tue scelte scrivi ad abatondamanhur@gmail.com."
   },
   "en": {
    "dati": "Your details",
@@ -29,7 +32,10 @@
    "ko": "Sending failed. Please check your connection and try again.",
    "choose": "Please select one of the two options.",
    "must": "This box is required.",
-   "fill": "Please fill in first name, last name and e-mail."
+   "fill": "Please fill in first name, last name and e-mail.",
+   "done": "You already completed this form on {data}. Thank you!",
+   "again": "Fill in for another person",
+   "dup": "A form in the name of {nome} with this e-mail was already completed on {data}: there is no need to fill it in again. To change your choices, write to abatondamanhur@gmail.com."
   },
   "de": {
    "dati": "Ihre Daten",
@@ -44,7 +50,10 @@
    "ko": "Senden fehlgeschlagen. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
    "choose": "Bitte wählen Sie eine der beiden Optionen.",
    "must": "Dieses Feld ist erforderlich.",
-   "fill": "Bitte Vorname, Nachname und E-Mail ausfüllen."
+   "fill": "Bitte Vorname, Nachname und E-Mail ausfüllen.",
+   "done": "Sie haben dieses Formular bereits am {data} ausgefüllt. Vielen Dank!",
+   "again": "Für eine weitere Person ausfüllen",
+   "dup": "Für {nome} wurde mit dieser E-Mail-Adresse bereits am {data} ein Formular ausgefüllt: Sie müssen es nicht erneut ausfüllen. Um Ihre Angaben zu ändern, schreiben Sie an abatondamanhur@gmail.com."
   },
   "fr": {
    "dati": "Vos coordonnées",
@@ -59,7 +68,10 @@
    "ko": "L'envoi a échoué. Vérifiez votre connexion et réessayez.",
    "choose": "Veuillez choisir l'une des deux options.",
    "must": "Cette case est obligatoire.",
-   "fill": "Veuillez indiquer prénom, nom et e-mail."
+   "fill": "Veuillez indiquer prénom, nom et e-mail.",
+   "done": "Vous avez déjà rempli ce formulaire le {data}. Merci !",
+   "again": "Remplir pour une autre personne",
+   "dup": "Un formulaire au nom de {nome} a déjà été rempli avec cette adresse e-mail le {data} : inutile de le remplir à nouveau. Pour modifier vos choix, écrivez à abatondamanhur@gmail.com."
   },
   "es": {
    "dati": "Sus datos",
@@ -74,7 +86,10 @@
    "ko": "No se ha podido enviar. Compruebe su conexión e inténtelo de nuevo.",
    "choose": "Seleccione una de las dos opciones.",
    "must": "Esta casilla es obligatoria.",
-   "fill": "Indique nombre, apellidos y correo electrónico."
+   "fill": "Indique nombre, apellidos y correo electrónico.",
+   "done": "Ya completó este formulario el {data}. ¡Gracias!",
+   "again": "Completar para otra persona",
+   "dup": "Ya se completó un formulario a nombre de {nome} con este correo electrónico el {data}: no es necesario completarlo de nuevo. Para modificar sus opciones, escriba a abatondamanhur@gmail.com."
   },
   "ru": {
    "dati": "Ваши данные",
@@ -89,7 +104,10 @@
    "ko": "Не удалось отправить. Проверьте подключение и попробуйте ещё раз.",
    "choose": "Выберите один из двух вариантов.",
    "must": "Это поле обязательно.",
-   "fill": "Укажите имя, фамилию и электронную почту."
+   "fill": "Укажите имя, фамилию и электронную почту.",
+   "done": "Вы уже заполнили эту форму {data}. Спасибо!",
+   "again": "Заполнить для другого человека",
+   "dup": "Форма на имя {nome} с этим адресом эл. почты уже была заполнена {data}: заполнять её повторно не нужно. Чтобы изменить свой выбор, напишите на abatondamanhur@gmail.com."
   }
  },
  "DOC": {
