@@ -220,44 +220,52 @@ const SYS = {
 
 const EVENTS = [
   {
-    date:"Mer 2 Dic",dateEN:"Wed 2 Dec",
+    date:"Mer 9 Dic",dateEN:"Wed 9 Dec",
     title:"Serata con i Teorici",titleEN:"Meeting with Theoreticians",
     time:"19:30 – 21:00",loc:"Damjl, Via Pramarzo 3",
-    desc:"I Teorici di Damanhur condividono le loro ricerche in una serata di ascolto e domande, aperta anche agli ospiti.",
-    descEN:"Damanhur's Theoreticians share their research in an evening of listening and questions, open to guests as well.",
-    url:"https://damanhur.community/event/meeting-with-theoreticians/2026-12-02/"
+    desc:"Una serata di ascolto e domande in cui i Teorici di Damanhur raccontano le loro ricerche, aperta anche agli ospiti.",
+    descEN:"An evening of listening and questions in which Damanhur's Theoreticians share their research, open to guests as well.",
+    url:"https://damanhur.community/event/meeting-with-theoreticians/2026-12-09/"
   },
   {
-    date:"Gio 3 Dic",dateEN:"Thu 3 Dec",
+    date:"Gio 10 Dic",dateEN:"Thu 10 Dec",
     title:"Assemblea Sociale Generale",titleEN:"Social General Meeting",
     time:"19:30 – 21:00",loc:"Damjl, Via Pramarzo 3",
-    desc:"Un momento in cui la comunità si riunisce per confrontarsi e guardare insieme nella stessa direzione.",
-    descEN:"A time when the community comes together to exchange views and look together in the same direction.",
-    url:"https://damanhur.community/event/social-general-meeting/2026-12-03/"
+    desc:"Una serata pubblica in cui la comunità si confronta sui temi sociali e sulla vita condivisa.",
+    descEN:"A public evening in which the community talks together about social matters and shared life.",
+    url:"https://damanhur.community/event/social-general-meeting/2026-12-10/"
   },
   {
-    date:"Ven 4 Dic",dateEN:"Fri 4 Dec",
+    date:"Ven 11 Dic",dateEN:"Fri 11 Dec",
     title:"Venerdì con Falco",titleEN:"Fridays with Falco",
     time:"19:30 – 21:00",loc:"Damjl, Via Pramarzo 3",
-    desc:"Il consueto appuntamento del venerdì sera, tra riflessioni e silenzi, nel solco del pensiero del fondatore.",
-    descEN:"The usual Friday-evening gathering, with moments of reflection and silence, following the founder's line of thought.",
-    url:"https://damanhur.community/event/fridays-with-falco/2026-12-04/"
-  },
-  {
-    date:"Dom 6 Dic",dateEN:"Sun 6 Dec",
-    title:"La Triade",titleEN:"The Triad",
-    time:"16:30 – 18:00",loc:"Templi dell'Umanità, Via Baldissero 21, Vidracco (TO)",
-    desc:"Un pomeriggio domenicale di musica, movimento o silenzio dentro i Templi dell'Umanità, riservato a chi li ha già visitati.",
-    descEN:"A Sunday afternoon of music, movement or silence inside the Temples of Humankind, for those who have already visited them.",
-    url:"https://damanhur.community/event/the-triad-2/2026-12-06/"
+    desc:"Il venerdì sera si riascoltano gli insegnamenti di Falco Tarassaco, fondatore di Damanhur, attraverso i suoi video.",
+    descEN:"On Friday evenings the teachings of Falco Tarassaco, Damanhur's founder, are revisited through his videos.",
+    url:"https://damanhur.community/event/fridays-with-falco/2026-12-11/"
   },
   {
     date:"Sab 12 Dic",dateEN:"Sat 12 Dec",
     title:"Rito Damanhur GET (mensile)",titleEN:"Damanhur GET Ritual (monthly)",
     time:"19:45 – 21:00",loc:"Damjl, Via Pramarzo 3",
-    desc:"Il rito mensile in cui la comunità raccoglie i propri talenti in un bene comune, al Tempio Aperto o nei Templi secondo il meteo; gratuito, in italiano, con iscrizione al Welcome Center e dopo aver visitato Damjl o i Templi.",
-    descEN:"The monthly ritual in which the community pools its talents for the common good, at the Open Temple or in the Temples depending on the weather; free, in Italian, with registration at the Welcome Center and after visiting Damjl or the Temples.",
+    desc:"Il rito mensile in cui la comunità offre i propri talenti a un bene comune; gratuito, in italiano, con iscrizione al Welcome Center e dopo aver visitato Damjl o i Templi.",
+    descEN:"The monthly ritual in which the community offers its talents to a common good; free, in Italian, with registration at the Welcome Center and after visiting Damjl or the Temples.",
     url:"https://damanhur.community/event/damanhur-get-ritual-3/2026-12-12/"
+  },
+  {
+    date:"Dom 13 Dic",dateEN:"Sun 13 Dec",
+    title:"La Triade",titleEN:"The Triad",
+    time:"16:30 – 18:00",loc:"Templi dell'Umanità, Via Baldissero 21, Vidracco (TO)",
+    desc:"Un pomeriggio di raccoglimento dentro i Templi dell'Umanità dedicato alle tre forze di Energia, Volontà e Conoscenza, per chi ha già visitato i Templi.",
+    descEN:"An afternoon of quiet presence inside the Temples of Humankind, devoted to the three forces of Energy, Will and Knowledge, for those who have already visited the Temples.",
+    url:"https://damanhur.community/event/the-triad-2/2026-12-13/"
+  },
+  {
+    date:"14–18 Dic",dateEN:"14–18 Dec",
+    title:"Awakening Essentials Retreat, Livello 1 e 2",titleEN:"Awakening Essentials Retreat, Level 1 & 2",
+    time:"5 giorni",timeEN:"5 days",loc:"Damjl, Via Pramarzo 3",
+    desc:"Cinque giorni dell'Academy, in inglese, per risvegliare i sensi interiori dell'anima con meditazione e movimento.",
+    descEN:"Five Academy days, in English, to awaken the soul's inner senses through meditation and movement.",
+    url:"https://damanhur.community/event/awakening-essentials-1-2-awaken-the-senses-lines-of-destiny-december-2026/"
   },
 ];
 
